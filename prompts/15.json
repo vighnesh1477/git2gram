@@ -1,17 +1,19 @@
 {
   "id": 15,
-  "name": "Floating Island Library of Dreams",
-  "description": "Countless islands float in a pastel twilight sky, each island a single open book. The pages are landscapes—forests, oceans, cities—that extend beyond the page edges. Bridges of arched light connect the islands. Readers sit on the margins, stepping into the stories.",
-  "prompt": "A breathtaking dreamscape: thousands of floating islands drifting in a soft pastel twilight sky (lavender, peach, mint). Each island is an enormous open book lying flat. The printed pages are 3D landscapes—forests growing up from the paper, oceans with real waves, cities with glowing windows—spilling over the page edges. Bridges of soft arched light connect the islands. Small figures (readers) sit on the page margins or step into the scenes. Surreal, peaceful, magical realism, 8K, wide panoramic view, intricate detail.",
-  "caption": "Every book a world, every reader a bridge. 📖🌉🌅 Where does your margin lead?",
+  "name": "The Rust Patina Cathedral",
+  "description": "An abandoned industrial cathedral where rust has bloomed into stained-glass-like patterns on every steel surface -- oxidation as sacred art, each corrosion pattern unique, illuminated by light through holes in the roof.",
+  "prompt": "Vast abandoned industrial cathedral -- steel arches, riveted plates, I-beam columns. Every surface transformed by decades of rust into breathtaking patina art: surfaces show concentric oxidation rings, dendritic iron oxide crystals, colorful interference patterns (blues, purples, greens, golds) like oil slicks. Roof holes project light beams through rust patterns, casting colored shadows. Rainwater channels follow corrosion dendrites. Moss and lichen colonize in geometric succession. Pigeons nest in rivet holes. Sacred decay atmosphere. Textural detail on rust microtopography. Golden hour light through industrial windows. Beauty in entropy.",
+  "caption": "The steel prayed to oxygen for fifty years. This is the answer ⛪🟤 Each rivet head a tiny mandala. Each beam a landscape of iron surrender. The holes in the roof are stained glass now -- light paints through rust crystals in blues and purples no pigment could match. Decay as devotion. #RustPatinaCathedral #IndustrialDecay #OxidationArt #SacredRust #EntropyBeauty",
   "hashtags": [
-    "#FloatingLibrary",
-    "#BookIslands",
-    "#Dreamscape",
-    "#LivingStories",
-    "#MagicalBooks",
-    "#TwilightSky",
-    "#AIArt",
-    "#StoryWorlds"
+    "#RustPatinaCathedral",
+    "#IndustrialDecay",
+    "#OxidationArt",
+    "#SacredRust",
+    "#EntropyBeauty",
+    "#AbandonedPlaces",
+    "#IndustrialArchaeology",
+    "#PatinaPatterns",
+    "#IronOxide",
+    "#WabiSabi"
   ]
 }

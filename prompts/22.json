@@ -1,17 +1,19 @@
 {
   "id": 22,
-  "name": "Aurora Bear Constellation",
-  "description": "A massive bear made entirely of living aurora borealis walks across a frozen tundra. Its fur ripples with greens, purples, and reds. Stars shine through its translucent body. Where it steps, flowers of frost bloom instantly. Its breath creates new northern lights.",
-  "prompt": "A colossal bear formed entirely from living, dynamic aurora borealis walking across a vast frozen tundra under a star-filled sky. Its body is translucent, rippling curtains of emerald, violet, and crimson light—stars visible through it. Each paw step causes instant blooms of intricate frost flowers (ferns, feathers) on the permafrost. Its exhaled breath expands into new auroral arcs. Majestic, ethereal, mythic scale, 8K, particle simulation for fur, volumetric lighting.",
-  "caption": "He carries the sky in his stride, and the earth blossoms at his feet. 🐻🌌❄️ Follow the bear that paints the night.",
+  "name": "The Petrified Lightning Gallery",
+  "description": "A gallery of fulgurites -- lightning fossilized in sand -- each a branching glass tube capturing the exact path of a strike, displayed like sculptures with the thunder recorded as seismic data visualization.",
+  "prompt": "Gallery of fulgurites (petrified lightning) displayed as precious sculptures on illuminated pedestals. Each fulgurite: branching hollow glass tube formed when lightning (30,000°C) fused sand into lechatelierite. Forms vary: simple tubes, complex arborescent trees, root-like networks, spherical nodules. Colors: translucent white, smoky gray, greenish (iron), bluish (rare). Internal surfaces smooth, external rough sand adhesion. Each paired with: thunder waveform visualization (seismic infrasound), strike metadata (amperes, duration, date, location), high-speed video still of the strike. Dark gallery, dramatic spotlighting on glass branches. Scientific reverence, electrical beauty frozen in silica.",
+  "caption": "Lightning strikes sand. Sand becomes glass. The flash becomes forever ⚡🏺 Each branch is a decision the electricity made in microseconds. The thunder is recorded beside it -- a seismic fingerprint. Some tubes are meters long. The longest strike here carried 300,000 amperes. You're looking at the skeleton of a storm. #PetrifiedLightning #Fulgurite #LightningFossil #Lechatelierite #StormSkeleton",
   "hashtags": [
-    "#AuroraBear",
-    "#LivingAurora",
-    "#ConstellationAnimal",
-    "#FrostFlowers",
-    "#MythicNorth",
-    "#SpiritAnimal",
-    "#AIArt",
-    "#SkyWalker"
+    "#PetrifiedLightning",
+    "#Fulgurite",
+    "#LightningFossil",
+    "#Lechatelierite",
+    "#StormSkeleton",
+    "#LightningArt",
+    "#GlassTube",
+    "#ElectricalDischarge",
+    "#SandGlass",
+    "#StormArchive"
   ]
 }

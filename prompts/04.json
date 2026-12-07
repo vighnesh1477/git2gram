@@ -1,17 +1,19 @@
 {
   "id": 4,
-  "name": "Clockwork Butterfly Conservatory",
-  "description": "A towering Victorian glasshouse filled with mechanical butterflies. Their wings are crafted from brass gears, filigree copper, and stained glass. When they flutter, they produce soft chimes. Sunlight through the glass paints the mossy stone floor with living kaleidoscopes.",
-  "prompt": "Interior of a grand Victorian glass conservatory, towering wrought-iron and glass architecture. Filled with hundreds of mechanical butterflies perched on exotic plants and flying. Butterfly wings made of intricate brass gears, copper filigree, stained glass panels in jewel tones. They flutter silently, producing soft melodic chimes. Sunlight streams through the glass roof and walls, casting fragmented rainbow patterns on the moss-covered stone floor and climbing vines. Steampunk fantasy, intricate detail, warm golden hour lighting, 8K resolution, unreal engine 5 style.",
-  "caption": "Where mechanics meet metamorphosis. ⚙️🦋 Listen closely—you can hear the gears sing.",
+  "name": "The Porcelain Kintsugi Canyon",
+  "description": "A vast canyon where the rock strata are layers of fine porcelain, and every fracture has been repaired with flowing gold lacquer in the kintsugi tradition, creating glowing golden river networks through white cliffs.",
+  "prompt": "Massive canyon landscape where geological layers are thin sheets of translucent white porcelain -- kaolin, bone china, celadon -- stacked in sedimentary bands. Every crack, fault line, and erosion channel has been repaired with liquid gold kintsugi lacquer, creating a luminous network of golden veins tracing through miles of white cliffs. Gold rivers flow along fault lines. Gold waterfalls cascade over repaired fractures. Golden tree roots penetrate hairline cracks. Sunrise light makes the gold glow against porcelain. Some repaired sections show traditional kintsugi patterns -- cherry blossom, flowing water, lightning. Hyper-realistic geological scale, translucent porcelain texture, metallic gold reflection, dramatic lighting.",
+  "caption": "The earth broke, and someone loved it enough to mend it with gold 🏔️✨ Each fault line a scar honored. Each erosion channel a wound dressed in precious metal. The canyon doesn't hide its fractures -- it illuminates them. At sunset, the whole gorge pulses with golden veins like a living heart. #KintsugiCanyon #GoldenRepair #PorcelainLandscape #WabiSabi #HealingEarth",
   "hashtags": [
-    "#ClockworkButterfly",
-    "#SteampunkConservatory",
-    "#MechanicalNature",
-    "#VictorianGlasshouse",
-    "#GearArt",
-    "#StainedGlass",
-    "#AIArt",
-    "#FantasyMachinery"
+    "#KintsugiCanyon",
+    "#GoldenRepair",
+    "#PorcelainLandscape",
+    "#WabiSabi",
+    "#HealingEarth",
+    "#GeologicalArt",
+    "#GoldVeins",
+    "#FractureBeauty",
+    "#CeramicWorld",
+    "#MendedEarth"
   ]
 }

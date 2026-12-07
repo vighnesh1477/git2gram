@@ -1,17 +1,19 @@
 {
   "id": 21,
-  "name": "Crystal Lotus Data Center",
-  "description": "A futuristic data center shaped like a giant lotus flower. Each petal is a massive crystal server blade, glowing with the soft light of stored knowledge. The stem is a fiber-optic trunk. Data flows like luminous sap. The roots are cooling channels of liquid light. It sits in a zen garden of raked light-sand.",
-  "prompt": "A colossal futuristic data center designed as a blooming lotus flower. Each massive petal is a translucent crystal server blade, glowing internally with soft, shifting colors representing data flow (blues, greens, golds). The central stem is a thick fiber-optic trunk pulsing with light. Data streams visible as luminous sap flowing through veins in the petals. Roots descend into a zen garden of raked white 'sand' that is actually fine light-particles. Cooling channels glow like bioluminescent rivers. Cyberpunk serenity, high-tech fantasy, 8K, architectural visualization.",
-  "caption": "Where the world's memories bloom in crystal, tended by light. 🌸💾✨ What question would you ask the lotus?",
+  "name": "The Magnetic Termite Mound City",
+  "description": "A savanna of termite mounds aligned perfectly north-south by magnetic sensing -- each mound a thermal-regulating skyscraper, their collective alignment creating a city-wide compass visible from orbit.",
+  "prompt": "Aerial view of vast savanna covered in millions of termite mounds -- all perfectly aligned north-south (magnetic orientation). Mounds vary in size: small cones to 8-meter cathedral mounds with complex buttresses and ventilation chimneys. Internal structure visible in cross-section cutaway: fungus gardens, royal chamber, nursery, ventilation shafts, thermal regulation channels. Termite highways (covered tunnels) connect mounds in fractal network. Magnetic field lines visualized as subtle aurora-like glow along alignment axis. Sunset shadows stretch perfectly east-west. Herd animals graze between mounds. Baobab trees as scale reference. Mathematical biology, emergent architecture, planetary compass.",
+  "caption": "No architect. No blueprint. Just a million blind architects following the planet's field 🏗️🧲 Each mound a lung that breathes. Each tunnel a vein. Together they point true north -- a compass built from mud and saliva the size of a city. From orbit, the savanna writes the magnetic field in earth. #MagneticTermiteCity #TermiteArchitecture #MagneticAlignment #EmergentGeometry #BiologicalCompass",
   "hashtags": [
-    "#CrystalLotus",
-    "#DataCenterArt",
-    "#LightComputing",
-    "#CyberpunkNature",
-    "#ZenGarden",
-    "#FutureArchitecture",
-    "#AIArt",
-    "#DataBlossom"
+    "#MagneticTermiteCity",
+    "#TermiteArchitecture",
+    "#MagneticAlignment",
+    "#EmergentGeometry",
+    "#BiologicalCompass",
+    "#TermiteMounds",
+    "#SwarmIntelligence",
+    "#SavannaEcology",
+    "#NaturalArchitecture",
+    "#MagneticBiology"
   ]
 }
