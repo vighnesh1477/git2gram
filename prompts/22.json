@@ -1,19 +1,15 @@
 {
   "id": 22,
-  "name": "The Petrified Lightning Gallery",
-  "description": "A gallery of fulgurites -- lightning fossilized in sand -- each a branching glass tube capturing the exact path of a strike, displayed like sculptures with the thunder recorded as seismic data visualization.",
-  "prompt": "Gallery of fulgurites (petrified lightning) displayed as precious sculptures on illuminated pedestals. Each fulgurite: branching hollow glass tube formed when lightning (30,000°C) fused sand into lechatelierite. Forms vary: simple tubes, complex arborescent trees, root-like networks, spherical nodules. Colors: translucent white, smoky gray, greenish (iron), bluish (rare). Internal surfaces smooth, external rough sand adhesion. Each paired with: thunder waveform visualization (seismic infrasound), strike metadata (amperes, duration, date, location), high-speed video still of the strike. Dark gallery, dramatic spotlighting on glass branches. Scientific reverence, electrical beauty frozen in silica.",
-  "caption": "Lightning strikes sand. Sand becomes glass. The flash becomes forever ⚡🏺 Each branch is a decision the electricity made in microseconds. The thunder is recorded beside it -- a seismic fingerprint. Some tubes are meters long. The longest strike here carried 300,000 amperes. You're looking at the skeleton of a storm. #PetrifiedLightning #Fulgurite #LightningFossil #Lechatelierite #StormSkeleton",
+  "name": "Turtle Sky Bridge",
+  "description": "A massive stone and vine turtle-shaped bridge spanning a valley beneath a pastel cloudy sky.",
+  "prompt": "A massive stone and vine turtle-shaped bridge spanning a valley, pastel clouds filling the sky above, detailed textures, soft lighting, dramatic perspective",
+  "caption": "Cross the valley on the back of a stone turtle. 🐢🌤️",
   "hashtags": [
-    "#PetrifiedLightning",
-    "#Fulgurite",
-    "#LightningFossil",
-    "#Lechatelierite",
-    "#StormSkeleton",
-    "#LightningArt",
-    "#GlassTube",
-    "#ElectricalDischarge",
-    "#SandGlass",
-    "#StormArchive"
+    "#Bridge",
+    "#Turtle",
+    "#Valley",
+    "#Sky",
+    "#Fantasy",
+    "#Art"
   ]
 }

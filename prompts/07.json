@@ -1,19 +1,15 @@
 {
   "id": 7,
-  "name": "The Mycelial Neural Network",
-  "description": "A forest floor visualized as a living neural network -- mycelial threads as axons, mushroom fruiting bodies as ganglia, nutrient pulses as action potentials visible as bioluminescent waves traveling through the soil.",
-  "prompt": "Forest floor peeled back to reveal vast mycelial network as living neural architecture. Hyphal threads branch like axons and dendrites, glowing with bioluminescent action potentials -- waves of blue-green light traveling along pathways. Mushroom fruiting bodies (amanita, chanterelle, porcini, morel) act as ganglia, pulsing brighter when signals converge. Root tips of trees connect as synaptic junctions. Nutrient packets visible as glowing vesicles moving along highways. Soil microbes as support cells. Cross-section view showing depth layers. Scientific visualization aesthetic, neural network mapping style, bioluminescence in dark soil, magical but biologically grounded.",
-  "caption": "The forest thinks in chemical whispers 🍄🧠 Every mushroom a thought that fruited. Every root connection a synapse. The mycelium remembers every footprint, every rainfall, every season. Right now, a wave of phosphorus decision-making flows from oak to pine. The forest is solving a problem we can't perceive. #MycelialMind #ForestBrain #WoodWideWeb #NeuralNature #FungalIntelligence",
+  "name": "Bamboo Orchard",
+  "description": "A serene orchard of towering bamboo stalks interspersed with blooming cherry blossoms, sunlight filtering through.",
+  "prompt": "A tranquil bamboo orchard with tall green bamboo stalks and delicate pink cherry blossoms, sunlight streaming through leaves creating dappled shadows on a stone path, soft pastel colors, high detail",
+  "caption": "Where bamboo whispers and blossoms bloom. 🌸🎍",
   "hashtags": [
-    "#MycelialMind",
-    "#ForestBrain",
-    "#WoodWideWeb",
-    "#NeuralNature",
-    "#FungalIntelligence",
-    "#MyceliumNetwork",
-    "#BioluminescentFungi",
-    "#ForestCommunication",
-    "#NatureNeuroscience",
-    "#UndergroundWorld"
+    "#Bamboo",
+    "#Orchard",
+    "#CherryBlossom",
+    "#Sunlight",
+    "#Serenity",
+    "#NatureArt"
   ]
 }

@@ -1,19 +1,15 @@
 {
   "id": 17,
-  "name": "The Ice Core Timeline",
-  "description": "A vertical gallery where a single 3-kilometer ice core is displayed as a luminous column -- each annual layer visible, trapping ancient atmospheres, volcanic ash, pollen, and cosmic dust as readable history.",
-  "prompt": "Vertical gallery space dominated by a 3-kilometer ice core displayed as a luminous column in a climate-controlled glass cylinder. Annual layers visible as subtle density bands -- 300,000 years of climate history. Trapped bubbles of ancient atmosphere glow with spectral analysis colors: CO2 levels as red intensity, methane as blue, temperature isotopes as gold gradient. Volcanic ash layers as dark horizontal lines (Toba, Tambora, Krakatoa). Pollen spikes as green fluorescence. Cosmic dust (iridium, beryllium-10) as microscopic silver sparkles. Nuclear test layer (1945-1963) as sharp radioactive cesium-137 band. Industrial revolution soot transition. Visitors walk spiral ramp alongside core. Scientific cathedral atmosphere, precise lighting, data visualization beauty.",
-  "caption": "Three kilometers of frozen breath. 300,000 years of Earth's diary ❄️📜 Each bubble a snapshot of ancient air. The Toba eruption -- a black line at 74,000 years. The Industrial Revolution -- soot appearing like a smudge. The nuclear tests -- a radioactive signature that will last 100,000 years. We are writing in the ice right now. #IceCoreTimeline #ClimateArchive #FrozenHistory #Paleoclimate #EarthDiary",
+  "name": "Orchid Carousel",
+  "description": "A whimsical carousel made of blooming orchid petals, each seat a different vibrant orchid, rotating gently under a pastel sky.",
+  "prompt": "A whimsical carousel constructed from blooming orchid petals, each seat a different vibrant orchid, rotating gently under a soft pastel sky, delicate lighting, high detail",
+  "caption": "Ride the floral dream of the orchid carousel. 🌺🎠",
   "hashtags": [
-    "#IceCoreTimeline",
-    "#ClimateArchive",
-    "#FrozenHistory",
-    "#Paleoclimate",
-    "#EarthDiary",
-    "#IceCoreScience",
-    "#ClimateHistory",
-    "#AtmosphericRecord",
-    "#GlacialArchive",
-    "#DeepTime"
+    "#Orchid",
+    "#Carousel",
+    "#Floral",
+    "#Dreamy",
+    "#Art",
+    "#Nature"
   ]
 }

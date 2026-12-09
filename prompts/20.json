@@ -1,19 +1,15 @@
 {
   "id": 20,
-  "name": "The Pollen Grain Observatory",
-  "description": "A microscopic observatory where each pollen grain is displayed as a unique architectural marvel -- spiked spheres, net-patterned ellipsoids, winged discs -- illuminated to reveal their species-specific geometry at massive scale.",
-  "prompt": "Vast observatory hall displaying pollen grains at architectural scale (meters wide). Each species a unique geometric marvel: spiky trilete spores (ferns), reticulate net-patterned spheres (pines), winged bisaccate grains (conifers), smooth porous spheres (grasses), spined echinate balls (sunflowers), folded colpi (oaks), ornate tectate patterns (orchids). Illuminated by structured light revealing surface topography. Pollen walls (exine) show columellae, bacula, tectum structures. Arranged phylogenetically. Visitors walk among giant pollen. Microscopic precision at macro scale. Scientific wonder, geometric beauty, evolutionary art gallery.",
-  "caption": "Every sneeze releases a thousand cathedrals 🌸🔬 The pine grain flies on twin wings. The sunflower wears spines like armor. The orchid folds itself into origami. The grass keeps it simple -- a porous sphere. At this scale, you see: evolution is an architect with infinite imagination. #PollenGrainObservatory #MicroscopicArchitecture #PollenGeometry #Palynology #EvolutionaryArt",
+  "name": "Moon Harbor",
+  "description": "A quiet harbor under a full moon, with lantern-lit boats gently bobbing on calm water.",
+  "prompt": "A quiet harbor under a full moon, lantern-lit boats bobbing on calm water, moonlight reflections shimmering, serene night ambiance, detailed boats, soft lighting",
+  "caption": "Moonlit tides whisper stories of the sea. 🌙⛵",
   "hashtags": [
-    "#PollenGrainObservatory",
-    "#MicroscopicArchitecture",
-    "#PollenGeometry",
-    "#Palynology",
-    "#EvolutionaryArt",
-    "#PollenArt",
-    "#MicroscopicWorld",
-    "#PlantReproduction",
-    "#GeometricNature",
-    "#ScientificBeauty"
+    "#Harbor",
+    "#Moon",
+    "#Lantern",
+    "#Night",
+    "#Water",
+    "#Art"
   ]
 }

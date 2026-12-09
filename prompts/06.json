@@ -1,19 +1,15 @@
 {
   "id": 6,
-  "name": "The Meteorite Seed Vault",
-  "description": "Deep inside an iron-nickel asteroid, a vault preserves seeds in chambers carved from the meteorite's own crystalline Widmanstätten patterns, each seed suspended in zero-gravity by magnetic fields.",
-  "prompt": "Interior of a hollowed iron-nickel asteroid. Walls display perfect Widmanstätten patterns -- interlocking geometric crystals of kamacite and taenite etched by cosmic time. Chambers carved along crystal boundaries hold seeds from every Earth biome suspended in magnetic levitation fields -- visible as subtle distortion halos around each seed. Seeds glow with faint bioluminescence: forest seeds emerald, desert seeds amber, alpine seeds icy blue, tropical seeds magenta. Central chamber contains a 'memory tree' grown from the first seed, roots following crystal planes. Cold cosmic light from viewports. Stars visible through transparent airlock. Scientific realism, metallic crystal textures, zero-gravity composition, awe-inspiring scale.",
-  "caption": "Humanity's backup drive, written in cosmic iron ☄️🌱 The asteroid's own crystalline fingerprint -- those Widmanstätten patterns formed over millions of years of slow cooling -- now cradles Earth's genetic memory. Each seed floats in a magnetic embrace. The forest seeds glow green. The desert seeds glow gold. Waiting for a world that needs them. #MeteoriteVault #SeedArchive #WidmanstattenPattern #CosmicArk #MagneticLevitation",
+  "name": "Lichen Spire",
+  "description": "A towering stone spire covered in vibrant green lichen, illuminated by sunrise light with a small wooden platform at the top.",
+  "prompt": "A tall stone spire heavily covered in vibrant green lichen, sunrise light casting warm golden tones, small wooden observation platform at the top, panoramic valley view, crisp detail, natural lighting",
+  "caption": "Reaching for the sunrise from a lichen-covered spire. 🌄",
   "hashtags": [
-    "#MeteoriteVault",
-    "#SeedArchive",
-    "#WidmanstattenPattern",
-    "#CosmicArk",
-    "#MagneticLevitation",
-    "#SpaceArchitecture",
-    "#AsteroidBase",
-    "#Biodiversity",
-    "#FutureSeeds",
-    "#IronCrystal"
+    "#Spire",
+    "#Lichen",
+    "#Sunrise",
+    "#Nature",
+    "#Exploration",
+    "#Art"
   ]
 }

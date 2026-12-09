@@ -1,19 +1,15 @@
 {
   "id": 24,
-  "name": "The Gravitational Wave Observatory Garden",
-  "description": "A zen garden where sand patterns visualize gravitational wave detections -- each ripple in the raked gravel represents a black hole merger billions of light-years away, the pattern preserved until the next detection.",
-  "prompt": "Japanese zen garden (karesansui) where raked gravel patterns encode gravitational wave signals. Central feature: large circular gravel bed. Raked concentric rings represent spacetime. Superimposed: precise spiral-in and merger waveforms from LIGO/Virgo detections -- GW150914 (first detection), GW170817 (neutron star merger), GW190521 (intermediate mass black holes). Each detection a distinct spiral pattern in gravel. Stone markers indicate masses, distances, dates. Surrounding moss islands as galaxies. Bamboo fence. Viewing platform. Morning dew on gravel ridges. Monochrome elegance, scientific data as meditation, cosmic violence rendered in peaceful sand.",
-  "caption": "Two black holes danced for a billion years. Their final embrace rippled spacetime. We caught the ripple in sand 🌊🪨 GW150914 -- the first whisper. GW170817 -- the neutron star wedding that made gold. GW190521 -- the impossible middleweights. The garden keeps the patterns until the next merger. The universe rings. We rake. #GravitationalWaveGarden #LIGO #SpacetimeRipple #BlackHoleMerger #ZenGarden",
+  "name": "Desert Dunes",
+  "description": "Rolling desert dunes illuminated by the soft glow of a setting sun, with delicate sand patterns and distant mirages.",
+  "prompt": "Rolling desert dunes bathed in the soft glow of a setting sun, delicate sand patterns, distant oasis mirage, warm amber tones, high detail, wide landscape view",
+  "caption": "Sand whispers stories as the sun sets. 🌾🌅",
   "hashtags": [
-    "#GravitationalWaveGarden",
-    "#LIGO",
-    "#SpacetimeRipple",
-    "#BlackHoleMerger",
-    "#ZenGarden",
-    "#GravitationalWaves",
-    "#GW150914",
-    "#CosmicData",
-    "#SandPatterns",
-    "#PhysicsArt"
+    "#Desert",
+    "#Dunes",
+    "#Sunset",
+    "#Sand",
+    "#Landscape",
+    "#Art"
   ]
 }

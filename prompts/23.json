@@ -1,19 +1,15 @@
 {
   "id": 23,
-  "name": "The Breath Condensation Cathedral",
-  "description": "In arctic winter, a cathedral built entirely from frozen human breath -- each brick a captured exhale, walls glowing with the latent heat of thousands of lives, melting slowly when spring arrives.",
-  "prompt": "Arctic winter cathedral constructed from bricks of frozen human breath. Each brick: a captured exhale frozen into delicate ice lattice -- visible as feathery hoarfrost structures, unique as fingerprints. Walls glow with subtle thermal emission (infrared visualized as color) -- warmer bricks (recent breaths) golden, older bricks blue. Mortar is frozen condensation. Stained glass windows are actually ice lenses showing trapped air bubbles. Interior temperature maintained by collective latent heat. Breath donors' names etched in frost on bricks. Aurora borealis through roof opening. Spring thaw beginning at base -- water droplets falling like tears. Ephemeral architecture, community memorial, thermal beauty.",
-  "caption": "We built it from what we gave away ❄️⛪ Each brick: one exhale. One moment of life frozen. The walls glow with the heat of 10,000 breaths. In spring, the cathedral weeps -- meltwater carrying each person back to the air. Next winter, we'll breathe it again. #BreathCathedral #FrozenBreath #ArcticArchitecture #EphemeralBuilding #CommunityMemorial",
+  "name": "Sunrise Seahorse",
+  "description": "A lone seahorse perched on a coral branch, illuminated by the first rays of sunrise over a calm sea.",
+  "prompt": "A solitary seahorse perched on a coral branch, bathed in the first rays of sunrise, calm sea background, pastel horizon, soft glowing light, high detail",
+  "caption": "Morning light embraces the seahorse. 🌅🦓",
   "hashtags": [
-    "#BreathCathedral",
-    "#FrozenBreath",
-    "#ArcticArchitecture",
-    "#EphemeralBuilding",
-    "#CommunityMemorial",
-    "#Hoarfrost",
-    "#LatentHeat",
-    "#IceArchitecture",
-    "#BreathArt",
-    "#SeasonalCycle"
+    "#Seahorse",
+    "#Sunrise",
+    "#Coral",
+    "#Sea",
+    "#Morning",
+    "#Art"
   ]
 }

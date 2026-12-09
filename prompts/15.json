@@ -1,19 +1,15 @@
 {
   "id": 15,
-  "name": "The Rust Patina Cathedral",
-  "description": "An abandoned industrial cathedral where rust has bloomed into stained-glass-like patterns on every steel surface -- oxidation as sacred art, each corrosion pattern unique, illuminated by light through holes in the roof.",
-  "prompt": "Vast abandoned industrial cathedral -- steel arches, riveted plates, I-beam columns. Every surface transformed by decades of rust into breathtaking patina art: surfaces show concentric oxidation rings, dendritic iron oxide crystals, colorful interference patterns (blues, purples, greens, golds) like oil slicks. Roof holes project light beams through rust patterns, casting colored shadows. Rainwater channels follow corrosion dendrites. Moss and lichen colonize in geometric succession. Pigeons nest in rivet holes. Sacred decay atmosphere. Textural detail on rust microtopography. Golden hour light through industrial windows. Beauty in entropy.",
-  "caption": "The steel prayed to oxygen for fifty years. This is the answer ⛪🟤 Each rivet head a tiny mandala. Each beam a landscape of iron surrender. The holes in the roof are stained glass now -- light paints through rust crystals in blues and purples no pigment could match. Decay as devotion. #RustPatinaCathedral #IndustrialDecay #OxidationArt #SacredRust #EntropyBeauty",
+  "name": "Whale Sky",
+  "description": "A massive gentle whale silhouette gliding through soft clouds, its body formed from translucent cloud material.",
+  "prompt": "A colossal gentle whale silhouette gliding through a sky filled with soft, wispy clouds, the whale formed from translucent cloud material, pastel colors, serene atmosphere, ultra-realistic",
+  "caption": "Dreams take flight on the back of a cloud whale. 🐳☁️",
   "hashtags": [
-    "#RustPatinaCathedral",
-    "#IndustrialDecay",
-    "#OxidationArt",
-    "#SacredRust",
-    "#EntropyBeauty",
-    "#AbandonedPlaces",
-    "#IndustrialArchaeology",
-    "#PatinaPatterns",
-    "#IronOxide",
-    "#WabiSabi"
+    "#Whale",
+    "#Sky",
+    "#Clouds",
+    "#Dreams",
+    "#Fantasy",
+    "#Art"
   ]
 }
