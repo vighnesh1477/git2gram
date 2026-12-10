@@ -1,15 +1,15 @@
 {
   "id": 12,
-  "name": "Moss Light Grove",
-  "description": "A quiet forest grove where luminous moss carpets the ground, casting a gentle green glow among ancient trees.",
-  "prompt": "A quiet forest grove covered in luminous green moss that glows softly, towering ancient trees with misty air, gentle ambient lighting, high detail, serene mood",
-  "caption": "Where moss lights the path in silent wonder. 🌿✨",
+  "name": "Luminous Coral Reef Library",
+  "description": "An underwater library where coral forms bookshelves, fish swim among pages.",
+  "prompt": "Underwater library with vibrant coral shelves holding ancient tomes, schools of tropical fish swimming among pages, shafts of light from surface, crystal clear water, hyper realistic, 8k",
+  "caption": "Read beneath the sea 🌊📖",
   "hashtags": [
-    "#Moss",
-    "#Forest",
-    "#Glow",
-    "#Nature",
-    "#Serenity",
+    "#Coral",
+    "#Library",
+    "#Underwater",
+    "#Fish",
+    "#Ocean",
     "#Art"
   ]
 }

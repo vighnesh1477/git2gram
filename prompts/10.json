@@ -1,15 +1,15 @@
 {
   "id": 10,
-  "name": "Snowflake Conservatory",
-  "description": "An elegant glass conservatory filled with delicate snowflake-shaped plants that sparkle like frost in soft winter light.",
-  "prompt": "An elegant glass conservatory interior filled with delicate snowflake-shaped plants that glisten like frost, soft diffused winter light, icy pastel color palette, ultra-detailed, photorealistic",
-  "caption": "Winter whispers through sparkling snowflake flora. ❄️",
+  "name": "Starfish Skybridge",
+  "description": "A massive skybridge formed by giant starfish, spanning between two floating islands, with clouds below.",
+  "prompt": "A colossal starfish skybridge connecting two floating islands, soft clouds below, sunrise hues, delicate starfish limbs forming the walkway, detailed textures, fantasy architecture, 8k",
+  "caption": "Walk the starfish bridge among clouds 🌊☁️",
   "hashtags": [
-    "#Conservatory",
-    "#Snowflake",
-    "#Winter",
-    "#Glass",
-    "#Nature",
+    "#Starfish",
+    "#Skybridge",
+    "#FloatingIslands",
+    "#Sunrise",
+    "#Fantasy",
     "#Art"
   ]
 }

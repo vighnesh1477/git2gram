@@ -1,15 +1,15 @@
 {
   "id": 24,
-  "name": "Desert Dunes",
-  "description": "Rolling desert dunes illuminated by the soft glow of a setting sun, with delicate sand patterns and distant mirages.",
-  "prompt": "Rolling desert dunes bathed in the soft glow of a setting sun, delicate sand patterns, distant oasis mirage, warm amber tones, high detail, wide landscape view",
-  "caption": "Sand whispers stories as the sun sets. 🌾🌅",
+  "name": "Prismatic Tide Pool Gallery",
+  "description": "Tide pools filled with glass sculptures that refract sunlight into rainbow patterns, creating a living gallery of light.",
+  "prompt": "Crystal glass sculptures placed in shallow tide pools, sunlight refracting through them to create vibrant rainbow patterns on surrounding rocks, forming a natural gallery of light, soft sea breeze, ultra detailed, sunrise glow, 8k",
+  "caption": "Where the sea paints with light 🌊🌈",
   "hashtags": [
-    "#Desert",
-    "#Dunes",
-    "#Sunset",
-    "#Sand",
-    "#Landscape",
-    "#Art"
+    "#TidePool",
+    "#Glass",
+    "#Light",
+    "#Nature",
+    "#Art",
+    "#Fantasy"
   ]
 }

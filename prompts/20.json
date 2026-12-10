@@ -1,15 +1,15 @@
 {
   "id": 20,
-  "name": "Moon Harbor",
-  "description": "A quiet harbor under a full moon, with lantern-lit boats gently bobbing on calm water.",
-  "prompt": "A quiet harbor under a full moon, lantern-lit boats bobbing on calm water, moonlight reflections shimmering, serene night ambiance, detailed boats, soft lighting",
-  "caption": "Moonlit tides whisper stories of the sea. 🌙⛵",
+  "name": "Solar-Powered Hot Air Balloon Observatory",
+  "description": "A hot air balloon with a solar panel envelope, carrying an observatory dome, floating over mountains.",
+  "prompt": "A massive hot air balloon with a solar panel envelope, carrying a glass observatory dome, floating over rugged mountain peaks at golden hour, sun rays flaring, ultra detailed, cinematic, 8k",
+  "caption": "Rise with the sun, see the stars 🌞🔭",
   "hashtags": [
-    "#Harbor",
-    "#Moon",
-    "#Lantern",
-    "#Night",
-    "#Water",
+    "#Balloon",
+    "#Solar",
+    "#Observatory",
+    "#Mountains",
+    "#Adventure",
     "#Art"
   ]
 }

@@ -1,15 +1,15 @@
 {
   "id": 16,
-  "name": "Mountain Oasis",
-  "description": "A hidden oasis nestled in a rugged mountain valley with a turquoise pool surrounded by cliffs and lush vegetation.",
-  "prompt": "A hidden mountain oasis with a turquoise pool surrounded by rugged cliffs and abundant green vegetation, bright daylight, crystal-clear water, detailed textures, panoramic view",
-  "caption": "Nature's secret pool in the mountains. 🏞️💧",
+  "name": "Solar Flamingo Oasis",
+  "description": "Flamingos constructed from sleek solar panels standing in a crystal oasis, reflecting sunlight.",
+  "prompt": "Flamingos constructed from sleek solar panels standing in a crystal oasis, reflecting bright sunlight, turquoise water, pastel sky, hyper realistic, vibrant colors, 8k",
+  "caption": "Solar flamingos at sunrise 🌅🦩",
   "hashtags": [
+    "#Flamingo",
+    "#Solar",
     "#Oasis",
-    "#Mountain",
-    "#Turquoise",
-    "#Nature",
-    "#Adventure",
-    "#Art"
+    "#Sunrise",
+    "#Art",
+    "#Eco"
   ]
 }
