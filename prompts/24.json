@@ -1,15 +1,15 @@
 {
   "id": 24,
-  "name": "Prismatic Tide Pool Gallery",
-  "description": "Tide pools filled with glass sculptures that refract sunlight into rainbow patterns, creating a living gallery of light.",
-  "prompt": "Crystal glass sculptures placed in shallow tide pools, sunlight refracting through them to create vibrant rainbow patterns on surrounding rocks, forming a natural gallery of light, soft sea breeze, ultra detailed, sunrise glow, 8k",
-  "caption": "Where the sea paints with light 🌊🌈",
+  "name": "Velvet Night Sky Observatory",
+  "description": "An observatory with velvet-draped telescopes, stars.",
+  "prompt": "An elegant observatory draped in deep velvet fabric, large brass telescopes pointed at a brilliant star-filled night sky, soft ambient lighting, detailed textures, cinematic, 8k",
+  "caption": "Observe the cosmos from a velvet-lined sanctuary of stars ✨🔭 #VelvetNight",
   "hashtags": [
-    "#TidePool",
-    "#Glass",
-    "#Light",
-    "#Nature",
-    "#Art",
-    "#Fantasy"
+    "#observatory",
+    "#velvet",
+    "#starrynight",
+    "#astronomy",
+    "#nightsky",
+    "#art"
   ]
 }
