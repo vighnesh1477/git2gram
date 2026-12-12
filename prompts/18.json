@@ -1,15 +1,16 @@
 {
   "id": 18,
-  "name": "Glowing Bamboo Grove",
-  "description": "A dense bamboo forest where each stalk emits a soft inner glow, fireflies weaving between the leaves.",
-  "prompt": "A dense bamboo grove where each stalk emits a soft inner glow, fireflies weaving between the leaves, twilight ambience, hyperrealistic, detailed, 8k",
-  "caption": "When bamboo lights up the night 🌿💡 #GlowingBamboo",
+  "name": "Folded Metal Origami Garden",
+  "description": "A sculpture garden of giant origami creatures folded from polished stainless steel, copper, and titanium -- their creases heat-sensitive, blooming into new shapes as the sun moves, never the same garden twice.",
+  "prompt": "Zen garden with colossal origami sculptures (5-15 meters) folded from mirror-polished stainless steel, heat-treated copper (blues/purples), anodized titanium (iridescent). Sharp geometric creases catch light. Thermochromic coating makes creases bloom color at different temperatures -- morning dew reveals hidden patterns, noon sun unfurls wings, sunset folds flowers closed. No two visits identical. Raked gravel reflects sculptures infinitely. 8K, kinetic metal origami, light-responsive art.",
+  "caption": "Steel that breathes with the sun. 🤖🌅 The garden rewrites itself every hour. Come back tomorrow -- it'll be new.",
   "hashtags": [
-    "#bamboo",
-    "#fireflies",
-    "#twilight",
-    "#glow",
-    "#nature",
-    "#fantasy"
+    "#MetalOrigami",
+    "#ThermochromicArt",
+    "#FoldedSteel",
+    "#KineticSculpture",
+    "#SunResponsive",
+    "#NeverSameTwice",
+    "#OrigamiGarden"
   ]
 }

@@ -1,15 +1,16 @@
 {
   "id": 4,
-  "name": "Neon Tide Pool Carnival",
-  "description": "A vibrant carnival set in glowing tide pools, with neon-lit stalls and marine creatures performing.",
-  "prompt": "A lively carnival scene set within glowing neon tide pools, colorful stalls with flickering neon signs, playful dolphins and sea turtles performing acrobatics, vibrant colors, high contrast, detailed, futuristic, 8k",
-  "caption": "Neon lights dance on the waves at a midnight carnival 🌊✨ #NeonTide #CarnivalVibes",
+  "name": "Microscope Slide Metropolis",
+  "description": "A gleaming city built upon giant glass microscope slides, where buildings are diatom frustules and radiolarian skeletons scaled to skyscraper size, connected by flagella bridges pulsing with bioluminescent traffic.",
+  "prompt": "Micro-city on enormous microscope slides (city-block sized) under soft laboratory lighting. Architecture based on microscopic life: diatom frustule skyscrapers with intricate silica latticework, radiolarian sphere domes, foraminifera chamber apartments, coccolithophore plate walkways. Flagella and cilia bridges pulse with rhythmic light (cellular transport). Mitochondria power plants glow ATP-green. Vesicle taxis shuttle glowing proteins. Dark field illumination makes everything luminous against black background. 8K, scientific fantasy, bioluminescent color palette, cinematic.",
+  "caption": "Life at the cellular scale, writ large. 🔬✨ A city where every brick is alive. Welcome to the invisible made visible.",
   "hashtags": [
-    "#neon",
-    "#tidepool",
-    "#carnival",
-    "#sea",
-    "#nightlife",
-    "#vibrant"
+    "#MicroMetropolis",
+    "#CellCity",
+    "#DiatomArchitecture",
+    "#MicroscopicWorld",
+    "#BioluminescentCity",
+    "#ScienceArt",
+    "#InvisibleVisible"
   ]
 }

@@ -1,15 +1,16 @@
 {
   "id": 23,
-  "name": "Dreamy Tea Cup Mountain",
-  "description": "A mountain shaped like a giant teacup, steam swirling.",
-  "prompt": "A colossal teacup-shaped mountain with steam swirling from its rim, surrounded by pastel clouds, whimsical architecture, soft pastel lighting, detailed, fantasy, 8k",
-  "caption": "Sip the clouds from a mountain teacup ☕️🏔️ #TeacupMountain",
+  "name": "Circuit Board Rice Terraces",
+  "description": "Mountain terraces etched like printed circuit boards -- traces of light instead of water, component villages (capacitor huts, resistor bridges, IC temples), logic-gate farmers tending crops of pure information.",
+  "prompt": "Steep mountain terraces patterned as enormous PCB (printed circuit board) -- copper traces glowing electric blue/green carry light instead of water. Through-hole component villages: cylindrical capacitor silos, resistor color-code cottages, DIP chip temples. SMD farmers in anti-static robes tend quantum dot seedlings. Via holes as stairs between terraces. Solar panel canopies. Binary sunrise (010101). Cool technical aesthetic, green solder mask landscape. 8K, cybernetic agriculture, techno-pastoral.",
+  "caption": "Where logic grows. 🌾💻 The harvest is knowledge. Farmers of the future tend fields of light.",
   "hashtags": [
-    "#teacup",
-    "#mountain",
-    "#fantasy",
-    "#clouds",
-    "#whimsical",
-    "#nature"
+    "#PCBTerraces",
+    "#CircuitFarming",
+    "#LightCrops",
+    "#TechnoPastoral",
+    "#LogicGates",
+    "#GreenSolderMask",
+    "#DigitalRice"
   ]
 }
