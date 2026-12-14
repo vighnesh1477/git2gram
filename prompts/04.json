@@ -1,16 +1,15 @@
 {
   "id": 4,
-  "name": "Microscope Slide Metropolis",
-  "description": "A gleaming city built upon giant glass microscope slides, where buildings are diatom frustules and radiolarian skeletons scaled to skyscraper size, connected by flagella bridges pulsing with bioluminescent traffic.",
-  "prompt": "Micro-city on enormous microscope slides (city-block sized) under soft laboratory lighting. Architecture based on microscopic life: diatom frustule skyscrapers with intricate silica latticework, radiolarian sphere domes, foraminifera chamber apartments, coccolithophore plate walkways. Flagella and cilia bridges pulse with rhythmic light (cellular transport). Mitochondria power plants glow ATP-green. Vesicle taxis shuttle glowing proteins. Dark field illumination makes everything luminous against black background. 8K, scientific fantasy, bioluminescent color palette, cinematic.",
-  "caption": "Life at the cellular scale, writ large. 🔬✨ A city where every brick is alive. Welcome to the invisible made visible.",
+  "name": "Cloud Library Sky Bridges",
+  "description": "An ancient library floating among cumulus clouds, with bridges made of bound books connecting marble towers, warm light spilling from arched windows.",
+  "prompt": "Majestic library floating among white cumulus clouds, towers of white marble and gold, bridges made of stacked leather-bound books connecting buildings, arched windows with cloud views, warm interior glow spilling out, soft sunlight, dreamy atmosphere, ultra detailed, architectural fantasy, 8k, no text, no people",
+  "caption": "A library where the shelves touch the sky. ☁️📚 #CloudLibrary #FloatingBooks",
   "hashtags": [
-    "#MicroMetropolis",
-    "#CellCity",
-    "#DiatomArchitecture",
-    "#MicroscopicWorld",
-    "#BioluminescentCity",
-    "#ScienceArt",
-    "#InvisibleVisible"
+    "#AIArt",
+    "#LibraryFantasy",
+    "#FloatingCastle",
+    "#BookLovers",
+    "#ArchitectureArt",
+    "#DreamyArt"
   ]
 }
