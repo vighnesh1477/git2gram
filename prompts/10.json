@@ -1,15 +1,19 @@
 {
   "id": 10,
-  "name": "Clockwork Hummingbird Conservatory",
-  "description": "Brass and copper mechanical hummingbirds hover among metallic flowers that bloom with gears, in a sunlit Victorian conservatory.",
-  "prompt": "Victorian glass conservatory filled with brass and copper clockwork hummingbirds hovering among mechanical flowers with gear petals, golden sunlight streaming through glass panels, intricate cogs and steam, hyper detailed, steampunk nature, cinematic depth, 8k, no text, no people",
-  "caption": "Nature, wound up and ready to fly. ⏰🐦 #ClockworkBirds #SteampunkGarden",
+  "name": "The Vintage Lens Bloom Valley",
+  "description": "A valley where vintage camera lenses grow like flowers from rich loam. Brass barrels as stems, glass elements as petals opening and closing like apertures. Iris diaphragms breathe with the wind. Lens caps lie like fallen leaves. A river of developer fluid flows through, its banks lined with film-strip reeds. The sky reflects in a thousand curved surfaces.",
+  "prompt": "Valley of vintage camera lenses growing as flowers from dark soil, brass barrels as stems, multi-element glass groups as petals with aperture blades opening/closing like breathing flowers, lens caps as fallen leaves, river of photographic developer fluid with film-strip reeds on banks, sky reflected in thousands of curved glass surfaces, golden hour, macro-meets-landscape, 8k, photographic fantasy realism",
+  "caption": "Every lens a flower. Every aperture a breath. 📷🌸 The valley sees in a thousand ways at once. What would you focus on? #LensFlowers #CameraGarden #PhotographyArt #ApertureBlossoms #VintageLenses #FocusOnBeauty",
   "hashtags": [
-    "#AIArt",
-    "#Steampunk",
-    "#Hummingbird",
-    "#MechanicalArt",
-    "#Conservatory",
-    "#DigitalArt"
+    "#cameraart",
+    "#vintagelenses",
+    "#photographyart",
+    "#lensart",
+    "#apertureart",
+    "#filmphotography",
+    "#opticalart",
+    "#aiartwork",
+    "#photogarden",
+    "#focusart"
   ]
 }

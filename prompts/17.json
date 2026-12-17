@@ -1,15 +1,19 @@
 {
   "id": 17,
-  "name": "Lantern Balloon Safari",
-  "description": "Hot air balloons shaped like traditional paper lanterns drifting over an African savanna at dawn, with paper-mache animals below.",
-  "prompt": "African savanna at dawn, hot air balloons shaped like glowing paper lanterns floating above golden grasslands, silhouettes of acacia trees, whimsical paper-mache wildlife below, warm sunrise colors, soft mist, cinematic composition, ultra detailed, 8k, no text, no people",
-  "caption": "A safari where the balloons are lanterns and the horizon glows. 🎈🦁 #LanternSafari #HotAirBalloon",
+  "name": "The Film Strip Niagara",
+  "description": "A thunderous waterfall composed of cascading 35mm film strips instead of water. Each frame catches light for a fraction of a second — memories, movies, home videos, dreams. The pool below is a developing tray where images rise like silver ghosts. Mist forms projector beams. Rainbows in the spray are color timing charts. The falls edit themselves in real time.",
+  "prompt": "Massive waterfall of cascading 35mm film strips catching light frame by frame — memories, movies, dreams visible in each frame, pool below as giant developing tray with silver ghost images rising, mist forming projector light beams, rainbows in spray as color timing charts, film editing itself in real time, cinematic surrealism, 8k, memory landscape fantasy",
+  "caption": "Life doesn't just pass — it projects. 🎞️💧 Every frame a moment. Every splash a memory developing. What's playing in your falls? #FilmFalls #MemoryWaterfall #CinematicLandscape #FrameByFrame #DevelopingDreams #SilverScreen",
   "hashtags": [
-    "#AIArt",
-    "#HotAirBalloon",
-    "#SafariArt",
-    "#LanternFestival",
-    "#SunriseArt",
-    "#DigitalArt"
+    "#filmart",
+    "#waterfallart",
+    "#cinematicart",
+    "#memoryart",
+    "#35mmfilm",
+    "#analogfilm",
+    "#developingtray",
+    "#aiartwork",
+    "#frameart",
+    "#silvergelatin"
   ]
 }
