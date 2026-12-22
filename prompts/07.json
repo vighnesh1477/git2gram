@@ -1,19 +1,17 @@
 {
   "id": 7,
-  "name": "The Candle Wax Cathedral",
-  "description": "A soaring gothic cathedral built entirely from dripping multicolored candle wax. Stalactites of crimson, ivory, gold, and midnight blue hang from vaulted ceilings. Wax roses bloom on pillars. Stained-glass windows are thin sheets of translucent wax glowing with internal flame-light. The floor is a pool of molten wax reflecting the architecture. Eternal flames dance on every spire.",
-  "prompt": "Gothic cathedral constructed entirely from dripping multicolored candle wax — crimson, ivory, gold, midnight blue stalactites from vaulted ceiling, wax roses blooming on pillars, translucent wax stained-glass windows glowing with internal flame light, molten wax floor reflecting architecture perfectly, eternal flames dancing on every spire and buttress, dramatic chiaroscuro, 8k, ethereal candlelight atmosphere",
-  "caption": "Built from light, melting into prayer. 🕯️⛪ Every drip a devotion. Every color a different hope. What would your candle build? #WaxCathedral #CandleLight #MeltingArchitecture #SacredGeometry #EternalFlame #WaxArt",
+  "name": "Twin Horizon Mirror Lake",
+  "description": "A perfectly still alpine lake creating a flawless mirror world where sky and water are indistinguishable, with a single wooden rowboat centered on the glassy surface.",
+  "prompt": "An impossibly still alpine lake at high altitude acting as a perfect optical mirror. The reflection is so flawless the horizon line vanishes -- sky and water become one continuous space. A single small wooden rowboat sits exactly centered, appearing to float in infinite blue. Snow-capped peaks, cumulus clouds, and deep azure sky reflect with absolute fidelity. The boat's reflection creates a perfect symmetrical twin. No ripples, no distortion. Minimalist composition, surreal symmetry, ultra-high definition, large format photography aesthetic, meditative stillness, 8k.",
+  "caption": "Where does the lake end and the sky begin? 🏔️🪞 #TwinHorizonMirrorLake",
   "hashtags": [
-    "#candleart",
-    "#waxart",
-    "#cathedralart",
-    "#gothicarchitecture",
-    "#candlelight",
-    "#meltingart",
-    "#sacredart",
-    "#aiartwork",
-    "#lightandshadow",
-    "#devotionalart"
+    "#MirrorLake",
+    "#PerfectReflection",
+    "#AlpineLake",
+    "#Symmetry",
+    "#Minimalism",
+    "#NaturePhotography",
+    "#Surrealism",
+    "#Stillness"
   ]
 }
