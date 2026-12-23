@@ -1,17 +1,14 @@
 {
   "id": 7,
-  "name": "Twin Horizon Mirror Lake",
-  "description": "A perfectly still alpine lake creating a flawless mirror world where sky and water are indistinguishable, with a single wooden rowboat centered on the glassy surface.",
-  "prompt": "An impossibly still alpine lake at high altitude acting as a perfect optical mirror. The reflection is so flawless the horizon line vanishes -- sky and water become one continuous space. A single small wooden rowboat sits exactly centered, appearing to float in infinite blue. Snow-capped peaks, cumulus clouds, and deep azure sky reflect with absolute fidelity. The boat's reflection creates a perfect symmetrical twin. No ripples, no distortion. Minimalist composition, surreal symmetry, ultra-high definition, large format photography aesthetic, meditative stillness, 8k.",
-  "caption": "Where does the lake end and the sky begin? 🏔️🪞 #TwinHorizonMirrorLake",
+  "name": "Aurora Desert Oasis",
+  "description": "A desert landscape at night, where the sand glows with patterns, and the Northern Lights dance overhead, with distant palm trees silhouetted.",
+  "prompt": "A vast desert night scene with luminous glowing sand patterns, vibrant Northern Lights arching across the sky, silhouetted palm trees, cool blue and purple tones, starry dust on dunes, cinematic lighting, photorealistic, magical atmosphere.",
+  "caption": "When deserts dream of northern lights. 🏜️✨",
   "hashtags": [
-    "#MirrorLake",
-    "#PerfectReflection",
-    "#AlpineLake",
-    "#Symmetry",
-    "#Minimalism",
-    "#NaturePhotography",
-    "#Surrealism",
-    "#Stillness"
+    "#aiart",
+    "#desert",
+    "#northernlights",
+    "#nightphotography",
+    "#digitalart"
   ]
 }

@@ -1,17 +1,14 @@
 {
   "id": 3,
-  "name": "Brass Owl Observatory Tower",
-  "description": "A towering steampunk owl constructed of polished brass and copper gears, its great lens eyes rotating to track celestial bodies, perched atop a Victorian observatory.",
-  "prompt": "A colossal mechanical owl perched atop a Victorian-era observatory dome, constructed entirely of polished brass, copper, and bronze gears, cogs, and riveted plates. Its massive eyes are sophisticated telescope lenses -- one refractor, one reflector -- that rotate and focus with audible clockwork precision. Feathers are articulated metal scales that shift with hydraulic hisses. The observatory below features a rotating copper dome with a slit open to a star-strewn night sky. Gears visible through joints. Warm gaslamp glow from within. Steampunk aesthetic, intricate mechanical detail, dramatic low angle, starry night with Milky Way, 8k masterpiece.",
-  "caption": "Time flies on brass wings. ⚙️🦉✨ #BrassOwlObservatory",
+  "name": "Lava Waterfall Cave",
+  "description": "A cave interior where glowing lava flows upward like a waterfall, defying gravity, illuminated by orange and red light.",
+  "prompt": "A breathtaking cave scene where molten lava flows upwards in a mesmerizing waterfall, defying gravity, surrounded by ancient rock formations, glowing orange and red light illuminating the darkness, dramatic lighting, volcanic textures, hyper-realistic, fantasy atmosphere.",
+  "caption": "When fire flows upward. 🔥🪨",
   "hashtags": [
-    "#Steampunk",
-    "#MechanicalOwl",
-    "#Observatory",
-    "#BrassArt",
-    "#Clockwork",
-    "#NightSky",
-    "#Astronomy",
-    "#VictorianFuturism"
+    "#aiart",
+    "#volcano",
+    "#fantasyart",
+    "#digitalpainting",
+    "#cavelife"
   ]
 }

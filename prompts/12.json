@@ -1,17 +1,14 @@
 {
   "id": 12,
-  "name": "Papier-Mâché Lunar Hamlet",
-  "description": "A whimsical moon village crafted entirely from papier-mâché and paper clay, with crinkled texture domes, paper-mache crater gardens, and residents made of folded paper.",
-  "prompt": "A charming miniature village on the Moon's surface, entirely handcrafted from papier-mâché, paper clay, and recycled paper. Domed habitats show beautiful crinkled textures and layered newspaper strips painted in soft whites, greys, and earth tones. Crater gardens grow paper flowers and origami vegetables. Tiny residents -- folded paper astronauts, paper-mache moon rabbits, crumpled paper rocks -- go about daily life. Earth rises huge and blue on the horizon, casting blue light. Stars are pinpricks in black velvet. Stop-motion aesthetic, tactile paper fibers visible, whimsical charm, macro detail, 8k.",
-  "caption": "One small fold for paper, one giant leap for imagination. 🌙📰 #PapierMacheLunarHamlet",
+  "name": "Mossy Clock Tower Library",
+  "description": "An old clock tower turned library, with moss growing between books, gears visible through windows, warm light from windows.",
+  "prompt": "A charming old clock tower converted into a library, vines and moss growing between stacked books, visible clock gears through tall windows, warm amber light leaking out, cobblestone ground, vintage aesthetic, detailed architecture, soft shadows, atmospheric, watercolor style.",
+  "caption": "Where time stands still with a good book. 📚⏰",
   "hashtags": [
-    "#PaperMache",
-    "#MoonVillage",
-    "#PaperCraft",
-    "#StopMotion",
-    "#LunarBase",
-    "#RecycledArt",
-    "#Whimsical",
-    "#HandmadeWorld"
+    "#aiart",
+    "#clocktower",
+    "#library",
+    "#vintage",
+    "#moss"
   ]
 }

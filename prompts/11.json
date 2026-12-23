@@ -1,17 +1,14 @@
 {
   "id": 11,
-  "name": "Synthetic Koi Neon Canal",
-  "description": "A narrow cyberpunk canal lined with glowing lanterns, where magnificent koi with circuit-pattern scales and fiber-optic whiskers swim beneath a holographic cherry blossom canopy.",
-  "prompt": "A narrow canal in a dense cyberpunk megacity, water dark as ink reflecting infinite neon. Magnificent koi carp glide beneath the surface -- their scales are living circuit boards pulsing with soft bioluminescent blues, reds, and golds, whiskers of fiber-optic filament trailing data-light. Above, a canopy of holographic cherry blossoms projects pink petals that pass through solid objects. Lanterns line the canal: paper spheres with floating kanji holograms. Mist carries the scent of ozone and rain. Blade Runner aesthetic, high contrast neon noir, reflections, volumetric fog, 8k, ray tracing.",
-  "caption": "Even in the electric dark, beauty finds a way to swim. 🐟🌸💙 #SyntheticKoiNeonCanal",
+  "name": "Paper Crane Sky Parliament",
+  "description": "A sky filled with thousands of paper cranes flying in formation, forming the shape of a parliament building.",
+  "prompt": "A breathtaking sky filled with thousands of delicate paper cranes flying in perfect formation, collectively shaping the silhouette of an ancient parliament building, soft golden sunlight, dynamic motion, origami art, airy atmosphere, high detail, cinematic composition.",
+  "caption": "Folding hope into the sky. 🕊️🕊️🕊️",
   "hashtags": [
-    "#Cyberpunk",
-    "#KoiFish",
-    "#NeonNoir",
-    "#Holographic",
-    "#Bioluminescence",
-    "#FutureNature",
-    "#Synthwave",
-    "#TokyoAesthetic"
+    "#aiart",
+    "#origami",
+    "#skyscape",
+    "#paper cranes",
+    "#art"
   ]
 }

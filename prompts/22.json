@@ -1,17 +1,14 @@
 {
   "id": 22,
-  "name": "Shadow Puppetry Crane Theater",
-  "description": "Origami cranes suspended in a dark space, illuminated by a single moving light source, casting enormous intricate shadows on the walls that dance and transform.",
-  "prompt": "A dramatic dark space where hundreds of delicate origami cranes hang suspended on invisible filaments at varying heights. A single powerful moving light source sweeps slowly through the installation. The cranes cast enormous, sharp-edged shadows on the surrounding walls -- but the shadows don't match the cranes. They transform: cranes become dragons, mountains, waves, forests, geometric impossibilities. The shadows dance and evolve as the light moves. Paper art becomes shadow theater. High contrast, theatrical lighting, minimalist elegance, 8k.",
-  "caption": "The paper folds one way. The shadow dreams another. 🕊️👤 #ShadowPuppetryCraneTheater",
+  "name": "Ink Wash Mountain Landscape",
+  "description": "A traditional ink wash painting style mountain, but with surreal elements like floating islands and waterfalls flowing upwards.",
+  "prompt": "A surreal ink wash painting style mountain landscape, floating islands, waterfalls flowing upwards into the sky, minimal brush strokes, monochrome with hints of cyan and gold, traditional East Asian aesthetic, dreamlike, high contrast, artistic, serene.",
+  "caption": "Ink and imagination. 🖌️🏔️",
   "hashtags": [
-    "#Origami",
-    "#ShadowArt",
-    "#PaperCranes",
-    "#LightAndShadow",
-    "#InstallationArt",
-    "#ShadowPuppetry",
-    "#Transformation",
-    "#Minimalism"
+    "#aiart",
+    "#inkwash",
+    "#surrealism",
+    "#mountain",
+    "#art"
   ]
 }

@@ -1,17 +1,14 @@
 {
   "id": 15,
-  "name": "Gilded Gear Lepidoptera",
-  "description": "A display case of extraordinary mechanical butterflies with wings of gold leaf over clockwork, bodies of jeweled movements, pinned not by needles but by tiny magnetic fields.",
-  "prompt": "A magnificent Victorian entomology display case filled with extraordinary mechanical butterflies and moths. Wings are ultrafine gold leaf over intricate brass clockwork -- gears visible through translucent sections, moving imperceptibly slowly. Bodies are jeweled movements with ruby bearings and sapphire pallets. Antennae are coiled springs. They are pinned not by needles but held in invisible magnetic suspension, hovering millimeters from the velvet backing. Labels in copperplate script: 'Chrysiridia gearus', 'Papilio mechanicus'. Warm museum lighting, extreme macro detail, horological precision, 8k.",
-  "caption": "Time flies. These just do it with more style. 🦋⚙️✨ #GildedGearLepidoptera",
+  "name": "Seed of the World Tree",
+  "description": "A massive tree made of interwoven roots and glowing vines, holding a glowing orb at its center, representing life.",
+  "prompt": "A colossal world tree with interwoven glowing roots and vines, a radiant glowing orb at its core, bioluminescent leaves, mystical forest floor, dramatic lighting, deep greens and purples, fantasy concept art, highly detailed, epic scale.",
+  "caption": "Life's core, rooted in wonder. 🌳✨",
   "hashtags": [
-    "#MechanicalButterfly",
-    "#ClockworkInsect",
-    "#GoldLeaf",
-    "#Horology",
-    "#Entomology",
-    "#Steampunk",
-    "#MuseumDisplay",
-    "#KineticArt"
+    "#aiart",
+    "#worldtree",
+    "#fantasy",
+    "#nature",
+    "#conceptart"
   ]
 }

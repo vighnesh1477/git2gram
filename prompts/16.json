@@ -1,17 +1,14 @@
 {
   "id": 16,
-  "name": "Subglacial Aurora Cavern",
-  "description": "A massive cavern beneath a glacier where the aurora borealis is visible through the ice ceiling, dancing in green and purple curtains above a frozen lake.",
-  "prompt": "A colossal subglacial cavern deep beneath an ice sheet. The ceiling is translucent glacial ice 50 meters thick, through which the aurora borealis blazes in magnificent curtains of emerald, violet, and crimson -- the ice acting as a giant diffuser, softening the light into an ethereal glow that fills the cavern. Walls are blue ice with trapped ancient air bubbles. A frozen lake occupies the floor, its surface perfectly preserving the aurora's reflection. Ice formations like stalactites hang from above. Otherworldly, silent, sublime. Polar photography, 8k, volumetric light through ice.",
-  "caption": "The sky fell down and froze, just to keep the lights. 🌌🧊 #SubglacialAuroraCavern",
+  "name": "Aurora Fox Patrol",
+  "description": "A team of fox-shaped robots patrolling an alien landscape under aurora skies.",
+  "prompt": "A group of sleek fox-shaped robotic sentinels patrolling an alien desert landscape under a vibrant aurora sky, glowing eyes, metallic fur, futuristic colors, dynamic pose, sci-fi concept art, dramatic lighting, detailed machinery, otherworldly terrain.",
+  "caption": "Robots of the aurora. 🦊🛸",
   "hashtags": [
-    "#AuroraBorealis",
-    "#IceCave",
-    "#Glacier",
-    "#Subglacial",
-    "#NorthernLights",
-    "#IcePhotography",
-    "#Polar",
-    "#Sublime"
+    "#aiart",
+    "#robotics",
+    "#alien",
+    "#aurora",
+    "#sciart"
   ]
 }

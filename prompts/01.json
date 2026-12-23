@@ -1,17 +1,14 @@
 {
   "id": 1,
-  "name": "Vintage Atlas Balloon Armada",
-  "description": "A fleet of hot air balloons crafted from antique world maps, their patchwork envelopes showing faded coastlines and sea monsters, drifting through a pastel dawn sky over a silent ocean.",
-  "prompt": "A majestic armada of hot air balloons made from vintage paper maps, each balloon a patchwork of sepia-toned atlas pages with hand-drawn coastlines, compass roses, and sea monsters. The balloons glow warmly from internal burners, illuminating the paper textures. They drift serenely through a breathtaking dawn sky of pale rose, lavender, and gold, reflected perfectly in a glass-calm ocean below. Wispy cirrus clouds catch the first light. Cinematic wide angle, 8k resolution, hyper-detailed paper fibers, volumetric lighting, ethereal atmosphere.",
-  "caption": "Where would you sail if your balloon was stitched from the dreams of ancient explorers? 🗺️🎈 #VintageAtlasBalloonArmada",
+  "name": "Starlight Seahorse Nebula",
+  "description": "A graceful seahorse swimming through a galaxy of twinkling stars and glowing gas clouds, blending marine life with space.",
+  "prompt": "A majestic seahorse swimming through a vibrant nebula, its body made of shimmering starlight and iridescent fish scales, surrounded by glowing gas clouds, distant stars, and cosmic dust, hyper-detailed, ethereal lighting, 8k resolution, magical realism.",
+  "caption": "When the ocean meets the cosmos. 🌊✨",
   "hashtags": [
-    "#AIArt",
-    "#VintageMaps",
-    "#HotAirBalloons",
-    "#DawnSky",
-    "#PaperArt",
-    "#Dreamscape",
-    "#Exploration",
-    "#Wanderlust"
+    "#aiart",
+    "#spaceart",
+    "#seahorse",
+    "#nebula",
+    "#digitalart"
   ]
 }
