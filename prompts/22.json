@@ -1,14 +1,17 @@
 {
   "id": 22,
-  "name": "Ink Wash Mountain Landscape",
-  "description": "A traditional ink wash painting style mountain, but with surreal elements like floating islands and waterfalls flowing upwards.",
-  "prompt": "A surreal ink wash painting style mountain landscape, floating islands, waterfalls flowing upwards into the sky, minimal brush strokes, monochrome with hints of cyan and gold, traditional East Asian aesthetic, dreamlike, high contrast, artistic, serene.",
-  "caption": "Ink and imagination. 🖌️🏔️",
+  "name": "The Popcorn Cloudburst",
+  "description": "Giant popcorn clouds burst in a golden sky and rain popcorn kernels over a rolling field.",
+  "prompt": "Giant fluffy popcorn clouds bursting in a golden sky and raining popcorn kernels over a rolling wheat field, warm sunset light, whimsical food-meets-weather surrealism, detailed textures, cinematic, no text, no letters, no logos, no watermark.",
+  "caption": "Forecast: 100% chance of snacks. 🍿☁️",
   "hashtags": [
     "#aiart",
-    "#inkwash",
-    "#surrealism",
-    "#mountain",
-    "#art"
+    "#popcorn",
+    "#cloudart",
+    "#surrealart",
+    "#foodart",
+    "#whimsicalart",
+    "#digitalart",
+    "#goldenhour"
   ]
 }

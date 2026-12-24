@@ -1,14 +1,17 @@
 {
   "id": 7,
-  "name": "Aurora Desert Oasis",
-  "description": "A desert landscape at night, where the sand glows with patterns, and the Northern Lights dance overhead, with distant palm trees silhouetted.",
-  "prompt": "A vast desert night scene with luminous glowing sand patterns, vibrant Northern Lights arching across the sky, silhouetted palm trees, cool blue and purple tones, starry dust on dunes, cinematic lighting, photorealistic, magical atmosphere.",
-  "caption": "When deserts dream of northern lights. 🏜️✨",
+  "name": "The Spaghetti Nebula",
+  "description": "A playful cosmic nebula made of glowing spaghetti strands swirling around meatball planets.",
+  "prompt": "A cosmic nebula made of glowing golden spaghetti strands swirling around meatball planets, tomato-sauce-red gas clouds, parmesan-dust stars, deep space background, playful surreal food-meets-space concept, rich textures, cinematic lighting, high detail, no text, no letters, no logos, no watermark.",
+  "caption": "The universe might just be a very elegant dinner party. 🍝🌌",
   "hashtags": [
     "#aiart",
-    "#desert",
-    "#northernlights",
-    "#nightphotography",
-    "#digitalart"
+    "#spaghettinebula",
+    "#spaceart",
+    "#foodart",
+    "#surrealart",
+    "#funnyart",
+    "#digitalart",
+    "#cosmicart"
   ]
 }

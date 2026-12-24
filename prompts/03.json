@@ -1,14 +1,17 @@
 {
   "id": 3,
-  "name": "Lava Waterfall Cave",
-  "description": "A cave interior where glowing lava flows upward like a waterfall, defying gravity, illuminated by orange and red light.",
-  "prompt": "A breathtaking cave scene where molten lava flows upwards in a mesmerizing waterfall, defying gravity, surrounded by ancient rock formations, glowing orange and red light illuminating the darkness, dramatic lighting, volcanic textures, hyper-realistic, fantasy atmosphere.",
-  "caption": "When fire flows upward. 🔥🪨",
+  "name": "The Soap Bubble City",
+  "description": "A tiny futuristic city enclosed inside giant iridescent soap bubbles floating above a wildflower meadow.",
+  "prompt": "A miniature futuristic city enclosed inside several giant iridescent soap bubbles floating above a wildflower meadow, tiny bridges connecting the bubbles, pastel sunrise sky, rainbow reflections on bubble surfaces, dew and floating pollen, dreamy scale, hyper-detailed, whimsical, cinematic, no text, no letters, no logos, no watermark.",
+  "caption": "A whole city could fit inside a bubble if you believed hard enough. 🫧🏙️",
   "hashtags": [
     "#aiart",
-    "#volcano",
+    "#soapbubble",
+    "#surrealcity",
     "#fantasyart",
-    "#digitalpainting",
-    "#cavelife"
+    "#dreamyart",
+    "#pastelart",
+    "#digitalart",
+    "#magicalrealism"
   ]
 }

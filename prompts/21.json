@@ -1,14 +1,17 @@
 {
   "id": 21,
-  "name": "Solar-Powered Pebble Beach",
-  "description": "A beach where pebbles are tiny solar panels, glowing at sunset, powering small lights.",
-  "prompt": "A serene sunset beach where each pebble is a tiny solar panel, glowing warm amber at dusk, gentle waves, small LED lights flickering along the shore, golden hour lighting, photorealistic texture, sustainable art, calming atmosphere.",
-  "caption": "Sun-powered shores. ☀️🏖️",
+  "name": "The Ice Pop Glacier",
+  "description": "A glacier made of giant colorful ice pops melting into a turquoise sea under a summer sunset.",
+  "prompt": "A glacier made of giant colorful ice pops melting into a turquoise sea, frosty popsicle sticks forming cliffs, summer sunset, playful surreal climate scene, detailed ice and fruit textures, cinematic, no text, no letters, no logos, no watermark.",
+  "caption": "A glacier that looks delicious — and a little too warm. 🍧🌊",
   "hashtags": [
     "#aiart",
-    "#solarpower",
-    "#beach",
-    "#sunset",
-    "#photorealism"
+    "#icepop",
+    "#glacierart",
+    "#summerart",
+    "#surrealart",
+    "#colorfulart",
+    "#digitalart",
+    "#funconcept"
   ]
 }

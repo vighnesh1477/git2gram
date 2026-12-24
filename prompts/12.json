@@ -1,14 +1,17 @@
 {
   "id": 12,
-  "name": "Mossy Clock Tower Library",
-  "description": "An old clock tower turned library, with moss growing between books, gears visible through windows, warm light from windows.",
-  "prompt": "A charming old clock tower converted into a library, vines and moss growing between stacked books, visible clock gears through tall windows, warm amber light leaking out, cobblestone ground, vintage aesthetic, detailed architecture, soft shadows, atmospheric, watercolor style.",
-  "caption": "Where time stands still with a good book. 📚⏰",
+  "name": "The Hailstone Orchard",
+  "description": "An orchard where trees bear giant translucent hailstones instead of fruit, glowing in cold morning light.",
+  "prompt": "An orchard where trees bear giant translucent hailstones instead of fruit, frost-covered grass, cold blue morning light, sun rays through ice, a frozen path, surreal winter fantasy, detailed ice refraction, cinematic, no text, no letters, no logos, no watermark.",
+  "caption": "Fruit that melts in the sun — a harvest you have to see to believe. 🌨️🍐",
   "hashtags": [
     "#aiart",
-    "#clocktower",
-    "#library",
-    "#vintage",
-    "#moss"
+    "#hailstone",
+    "#winterart",
+    "#orchard",
+    "#surrealart",
+    "#iceart",
+    "#digitalart",
+    "#magicalwinter"
   ]
 }
