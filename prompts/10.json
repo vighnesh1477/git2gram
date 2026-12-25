@@ -1,17 +1,15 @@
 {
   "id": 10,
-  "name": "The Domino Canyon",
-  "description": "A canyon where giant colorful dominoes lean and fall in a frozen chain reaction along the cliffs.",
-  "prompt": "A dramatic canyon where giant colorful dominoes lean and fall in a frozen chain reaction along the cliffside, dust and birds, warm desert light, surreal engineering, ultra-detailed, cinematic, no text, no letters, no logos, no watermark.",
-  "caption": "One small push can change the whole landscape. 🁣🏜️",
+  "name": "Taffy Coral Grotto",
+  "description": "An underwater sea cave filled with coral formations that look like swirled peppermint and taffy, with translucent rainbow fish swimming through glowing archways.",
+  "prompt": "A single image of an underwater sea cave filled with coral formations resembling swirled peppermint and taffy in pastel colors, translucent rainbow fish swimming through glowing archways, sunbeams filtering through water, magical underwater atmosphere, 8k, photorealistic, no text, no watermarks",
+  "caption": "A candy-colored secret hidden beneath the waves. 🍬🐠🌊",
   "hashtags": [
-    "#aiart",
-    "#domino",
-    "#surrealart",
-    "#canyonart",
-    "#fantasylandscape",
-    "#colorfulart",
-    "#digitalart",
-    "#conceptart"
+    "#CoralGrotto",
+    "#TaffyOcean",
+    "#AIArt",
+    "#UnderwaterCave",
+    "#RainbowFish",
+    "#OceanMagic"
   ]
 }

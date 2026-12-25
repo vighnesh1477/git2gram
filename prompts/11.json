@@ -1,17 +1,15 @@
 {
   "id": 11,
-  "name": "The Spice Dune Bazaar",
-  "description": "A cultural-inspired desert bazaar built among rolling dunes of colorful spices and tiny fabric awnings.",
-  "prompt": "A cultural-inspired desert bazaar built among rolling dunes of colorful spices — turmeric yellow, paprika red, cumin brown — tiny fabric awnings, brass lanterns, clay pots, distant camels, warm golden light, rich textures, cinematic wide shot, no text, no letters, no logos, no watermark.",
-  "caption": "A market where the dunes smell like warmth, color, and adventure. 🧂🌅",
+  "name": "Chronograph Bloom Garden",
+  "description": "A secret garden where flowers bloom with clock faces instead of petals, their golden hands moving slowly as twilight settles over brass stems and gear-shaped leaves.",
+  "prompt": "A single image of a secret garden where flowers bloom with clock faces instead of petals, golden hands moving slowly, brass stems, gear-shaped leaves, twilight lighting, magical steampunk nature, highly detailed, 8k, photorealistic, no text, no watermarks",
+  "caption": "Time doesn't pass here—it blossoms. ⏰🌸⚙️",
   "hashtags": [
-    "#aiart",
-    "#spicemarket",
-    "#desertbazaar",
-    "#culturalart",
-    "#surrealart",
-    "#warmtones",
-    "#digitalart",
-    "#travelart"
+    "#ClockFlowers",
+    "#SteampunkGarden",
+    "#AIArt",
+    "#TimeBlooms",
+    "#BrassNature",
+    "#TwilightGarden"
   ]
 }

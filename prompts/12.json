@@ -1,17 +1,15 @@
 {
   "id": 12,
-  "name": "The Hailstone Orchard",
-  "description": "An orchard where trees bear giant translucent hailstones instead of fruit, glowing in cold morning light.",
-  "prompt": "An orchard where trees bear giant translucent hailstones instead of fruit, frost-covered grass, cold blue morning light, sun rays through ice, a frozen path, surreal winter fantasy, detailed ice refraction, cinematic, no text, no letters, no logos, no watermark.",
-  "caption": "Fruit that melts in the sun — a harvest you have to see to believe. 🌨️🍐",
+  "name": "Conch Shell Echo Cove",
+  "description": "A beach cove where giant conch shells form a natural amphitheater, and visible sound waves ripple through the air like glowing translucent ribbons.",
+  "prompt": "A single image of a beach cove where giant conch shells form a natural amphitheater, visible sound waves rippling through the air like glowing translucent ribbons, ocean waves, sunset sky, magical acoustics, 8k, photorealistic, no text, no watermarks",
+  "caption": "Listen closely—the ocean is playing a symphony you can see. 🐚🎵🌊",
   "hashtags": [
-    "#aiart",
-    "#hailstone",
-    "#winterart",
-    "#orchard",
-    "#surrealart",
-    "#iceart",
-    "#digitalart",
-    "#magicalwinter"
+    "#ConchShell",
+    "#SoundWaves",
+    "#AIArt",
+    "#EchoCove",
+    "#OceanMusic",
+    "#SeashellMagic"
   ]
 }
