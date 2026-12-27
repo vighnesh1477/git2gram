@@ -1,15 +1,15 @@
 {
   "id": 20,
-  "name": "Glass Bead Waterfall",
-  "description": "A waterfall where every droplet is a colorful glass bead, forming a shimmering curtain over a pool filled with floating gemstones and lily pads.",
-  "prompt": "A single image of a waterfall where every droplet is a colorful glass bead, forming a shimmering curtain over a pool filled with floating gemstones and lily pads, sunlight refracting through beads, magical and sparkling, 8k, photorealistic, no text, no watermarks",
-  "caption": "Water doesn't fall here—it dances in rainbow beads. 💧💎🌈",
+  "name": "Snowflake Metropolis",
+  "description": "A dazzling city built inside a giant snowflake, with tiny towers, bridges, and icy spires glowing against a winter sky.",
+  "prompt": "A fantastical miniature metropolis built within the intricate branches of a giant snowflake suspended in a winter sky. Tiny towers, glowing blue windows, icy bridges, frozen gardens, sparkling ice crystals. Deep blue twilight, soft snowfall, ultra-detailed, cinematic composition, magical realism, no text, no logos.",
+  "caption": "No two cities are alike. This one is literally a snowflake. ❄️🏙️",
   "hashtags": [
-    "#GlassBeadWaterfall",
-    "#SparklingWater",
+    "#SnowflakeCity",
+    "#WinterFantasy",
+    "#IceArchitecture",
+    "#MiniatureWorld",
     "#AIArt",
-    "#GemstonePool",
-    "#MagicalNature",
-    "#RainbowDroplets"
+    "#MagicalWinter"
   ]
 }

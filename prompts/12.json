@@ -1,15 +1,15 @@
 {
   "id": 12,
-  "name": "Conch Shell Echo Cove",
-  "description": "A beach cove where giant conch shells form a natural amphitheater, and visible sound waves ripple through the air like glowing translucent ribbons.",
-  "prompt": "A single image of a beach cove where giant conch shells form a natural amphitheater, visible sound waves rippling through the air like glowing translucent ribbons, ocean waves, sunset sky, magical acoustics, 8k, photorealistic, no text, no watermarks",
-  "caption": "Listen closely—the ocean is playing a symphony you can see. 🐚🎵🌊",
+  "name": "Stump City",
+  "description": "A miniature city is built on top of a giant ancient tree stump, with tiny bridges, glowing windows, and gardens growing from the bark.",
+  "prompt": "A miniature fantastical city built atop a colossal ancient tree stump in a misty forest. Tiny buildings, winding staircases, wooden bridges, glowing windows, gardens, and lanterns. Morning light filtering through tall trees, moss and ferns, storybook scale, ultra-detailed, cinematic composition, no text, no logos.",
+  "caption": "A whole city on a single stump. What would your tiny street look like? 🏙️🌲",
   "hashtags": [
-    "#ConchShell",
-    "#SoundWaves",
+    "#MiniatureCity",
+    "#TreeStump",
+    "#TinyWorld",
+    "#ForestFantasy",
     "#AIArt",
-    "#EchoCove",
-    "#OceanMusic",
-    "#SeashellMagic"
+    "#Storybook"
   ]
 }
